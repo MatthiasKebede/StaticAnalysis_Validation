@@ -7,7 +7,7 @@
 python py/gen_json.py -id res
 ```
 
-### RQ 1
+### RQ1: Evaluating MoYe’s Efficiency as Pre-Analysis
 - Dump Classes & Reachable Methods
 ```bash
 python py/dump_info.py
@@ -17,13 +17,13 @@ python py/dump_info.py
 python py/read_json.py tab23 tab
 ```
 
-### RQ 2
+### RQ2: Evaluating MoYe’s Effectiveness in Graph Size Reduction as Pre-Analysis
 - Reproduce Fig 9 & 10
 ```bash
 python py/read_json.py ne_red tab
 ```
 
-### RQ 3
+### RQ3: Evaluating MoYe’s Impact on CFL-Reachability in the All-Queries Setting
 - Reproduce Fig 12
 ```bash
 python py/read_json.py sum_red tab
@@ -42,7 +42,7 @@ python py/read_json.py scale tab
 ```
 
 
-### RQ 4
+### RQ4: Evaluating MoYe’s Impact on CFL-Reachability in a Batch Setting
 - Reproduce Fig 15
 ```bash
 python py/read_json.py bc_spu 1 tab
