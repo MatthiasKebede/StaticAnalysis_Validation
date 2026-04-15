@@ -1,0 +1,9 @@
+{
+    "benchmark": "tradesoap",
+    "classes": 9954,
+    "methods": 94720,
+    "app-methods": 28425,
+    "reach-methods": 10330,
+    "reach-app-methods": 295,
+    "call-edges": 57408
+}

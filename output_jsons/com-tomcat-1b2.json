@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "tomcat",
+  "suffix": "1b2",
+  "path": "pa-graphs/tomcat.1b2",
+  "stats": [
+    {
+      "Time": 1.652,
+      "Mem": 39.1445
+    }
+  ],
+  "TT": 2.215,
+  "Nodes": 66045,
+  "Edges": 244086,
+  "Srcs": 57,
+  "snks": 7,
+  "NodeRed": 82.9556,
+  "EdgeRed": 82.2784,
+  "Avg_Time": 1.652,
+  "Avg_Mem": 39.1445,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

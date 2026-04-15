@@ -1,0 +1,9 @@
+{
+    "benchmark": "lusearch",
+    "classes": 8433,
+    "methods": 77106,
+    "app-methods": 9549,
+    "reach-methods": 8719,
+    "reach-app-methods": 397,
+    "call-edges": 47689
+}

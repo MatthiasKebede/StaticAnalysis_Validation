@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "xz",
+  "suffix": "g",
+  "path": "aa-graphs/xz.g",
+  "stats": [
+    {
+      "Time": 0.105,
+      "Mem": 10.8789
+    }
+  ],
+  "Nodes": 12795,
+  "Edges": 27848,
+  "Srcs": 377,
+  "snks": 568,
+  "NodeRed": 78.5072,
+  "EdgeRed": 80.3433,
+  "ContriEdges": 5474,
+  "FNodes": 12158,
+  "BNodes": 4138,
+  "Avg_Time": 0.105,
+  "Avg_Mem": 10.8789,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

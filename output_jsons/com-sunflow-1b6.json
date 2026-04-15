@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "sunflow",
+  "suffix": "1b6",
+  "path": "pa-graphs/sunflow.1b6",
+  "stats": [
+    {
+      "Time": 5.417,
+      "Mem": 69.332
+    }
+  ],
+  "TT": 6.89,
+  "Nodes": 115608,
+  "Edges": 430460,
+  "Srcs": 106,
+  "snks": 20,
+  "NodeRed": 83.8662,
+  "EdgeRed": 83.3213,
+  "Avg_Time": 5.417,
+  "Avg_Mem": 69.332,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "pmd",
+  "suffix": "g",
+  "path": "pa-graphs/pmd.g",
+  "stats": [
+    {
+      "Time": 6.149,
+      "Mem": 126.859
+    }
+  ],
+  "NodeRed": 40.5,
+  "EdgeRed": 23.512,
+  "Sources": 13368,
+  "Sinks": 31232,
+  "Nodes": 185812,
+  "Edges": 973112,
+  "Avg_Time": 6.149,
+  "Avg_Mem": 126.859,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

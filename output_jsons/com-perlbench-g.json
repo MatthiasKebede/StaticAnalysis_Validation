@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "perlbench",
+  "suffix": "g",
+  "path": "aa-graphs/perlbench.g",
+  "stats": [
+    {
+      "Time": 18.439,
+      "Mem": 194.695
+    }
+  ],
+  "TT": 19.878,
+  "Nodes": 160837,
+  "Edges": 424272,
+  "Srcs": 5906,
+  "snks": 17600,
+  "NodeRed": 71.0123,
+  "EdgeRed": 69.5617,
+  "Avg_Time": 18.439,
+  "Avg_Mem": 194.695,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

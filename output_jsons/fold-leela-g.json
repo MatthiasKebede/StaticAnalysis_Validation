@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "leela",
+  "suffix": "g",
+  "path": "aa-graphs/leela.g",
+  "stats": [
+    {
+      "Time": 0.153,
+      "Mem": 26.914
+    }
+  ],
+  "Nodes": 22861,
+  "Edges": 51234,
+  "Sources": 1884,
+  "Sinks": 2282,
+  "NodeRed": 39.644,
+  "EdgeRed": 36.187,
+  "Avg_Time": 0.153,
+  "Avg_Mem": 26.914,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

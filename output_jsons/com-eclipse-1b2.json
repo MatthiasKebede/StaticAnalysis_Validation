@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "eclipse",
+  "suffix": "1b2",
+  "path": "pa-graphs/eclipse.1b2",
+  "stats": [
+    {
+      "Time": 5.89,
+      "Mem": 72.9961
+    }
+  ],
+  "TT": 7.805,
+  "Nodes": 119123,
+  "Edges": 488122,
+  "Srcs": 100,
+  "snks": 120,
+  "NodeRed": 83.0713,
+  "EdgeRed": 82.9577,
+  "Avg_Time": 5.89,
+  "Avg_Mem": 72.9961,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

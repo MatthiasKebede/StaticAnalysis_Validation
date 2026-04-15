@@ -1,0 +1,143 @@
+
+>> com pa-graphs/avrora.g
+#TT	3.53
+#Nodes	86457
+#Edges	314544
+#Srcs	8282
+#snks	4529
+#NodeRed	76.645
+#EdgeRed	79.1635
+#Time	2.616
+#Mem	54.5625
+
+>> com pa-graphs/batik.g
+#TT	27.39
+#Nodes	199790
+#Edges	902310
+#Srcs	16863
+#snks	17366
+#NodeRed	75.7936
+#EdgeRed	74.7145
+#Time	21.184
+#Mem	127.656
+
+>> com pa-graphs/eclipse.g
+#TT	8.047
+#Nodes	119123
+#Edges	488122
+#Srcs	10020
+#snks	12027
+#NodeRed	78.4844
+#EdgeRed	80.3451
+#Time	6.026
+#Mem	73.0352
+
+>> com pa-graphs/fop.g
+#TT	157.962
+#Nodes	370007
+#Edges	1856600
+#Srcs	32099
+#snks	62416
+#NodeRed	71.883
+#EdgeRed	73.1987
+#Time	120.665
+#Mem	251.203
+
+>> com pa-graphs/h2.g
+#TT	13.757
+#Nodes	151070
+#Edges	668916
+#Srcs	10924
+#snks	22685
+#NodeRed	72.9927
+#EdgeRed	74.7883
+#Time	10.633
+#Mem	98.7695
+
+>> com pa-graphs/luindex.g
+#TT	7.067
+#Nodes	119191
+#Edges	430822
+#Srcs	8855
+#snks	12564
+#NodeRed	77.114
+#EdgeRed	80.1129
+#Time	5.422
+#Mem	71.8164
+
+>> com pa-graphs/lusearch.g
+#TT	1.885
+#Nodes	62110
+#Edges	229392
+#Srcs	5391
+#snks	897
+#NodeRed	82.4457
+#EdgeRed	82.4632
+#Time	1.388
+#Mem	37.0938
+
+>> com pa-graphs/pmd.g
+#TT	28.245
+#Nodes	185812
+#Edges	973112
+#Srcs	13368
+#snks	31232
+#NodeRed	72.2106
+#EdgeRed	69.0374
+#Time	21.868
+#Mem	126.762
+
+>> com pa-graphs/sunflow.g
+#TT	6.673
+#Nodes	115608
+#Edges	430460
+#Srcs	10664
+#snks	2090
+#NodeRed	82.9104
+#EdgeRed	82.9664
+#Time	5.111
+#Mem	69.2344
+
+>> com pa-graphs/tomcat.g
+#TT	2.247
+#Nodes	66045
+#Edges	244086
+#Srcs	5773
+#snks	747
+#NodeRed	82.524
+#EdgeRed	82.1493
+#Time	1.693
+#Mem	38.8281
+
+>> com pa-graphs/tradebeans.g
+#TT	2.922
+#Nodes	74438
+#Edges	273734
+#Srcs	6713
+#snks	747
+#NodeRed	82.924
+#EdgeRed	82.2689
+#Time	2.207
+#Mem	43.5195
+
+>> com pa-graphs/tradesoap.g
+#TT	2.877
+#Nodes	74438
+#Edges	273734
+#Srcs	6713
+#snks	747
+#NodeRed	82.924
+#EdgeRed	82.2689
+#Time	2.102
+#Mem	43.6094
+
+>> com pa-graphs/xalan.g
+#TT	7.434
+#Nodes	115361
+#Edges	455242
+#Srcs	9189
+#snks	13317
+#NodeRed	73.8829
+#EdgeRed	76.1764
+#Time	5.764
+#Mem	70.0312

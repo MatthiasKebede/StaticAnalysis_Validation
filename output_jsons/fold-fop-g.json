@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "fop",
+  "suffix": "g",
+  "path": "pa-graphs/fop.g",
+  "stats": [
+    {
+      "Time": 35.35,
+      "Mem": 251.207
+    }
+  ],
+  "NodeRed": 40.064,
+  "EdgeRed": 20.426,
+  "Sources": 32099,
+  "Sinks": 62416,
+  "Nodes": 370007,
+  "Edges": 1856600,
+  "Avg_Time": 35.35,
+  "Avg_Mem": 251.207,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

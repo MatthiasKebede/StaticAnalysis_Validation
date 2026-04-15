@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "xz",
+  "suffix": "g",
+  "path": "aa-graphs/xz.g",
+  "stats": [
+    {
+      "Time": 0.07,
+      "Mem": 14.898
+    }
+  ],
+  "Nodes": 12795,
+  "Edges": 27194,
+  "Sources": 377,
+  "Sinks": 568,
+  "NodeRed": 40.438,
+  "EdgeRed": 38.744,
+  "Avg_Time": 0.07,
+  "Avg_Mem": 14.898,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

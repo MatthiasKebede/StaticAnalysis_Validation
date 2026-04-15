@@ -1,0 +1,66 @@
+
+>> com aa-graphs/nab.1b5
+#TT	0.198
+#Nodes	18151
+#Edges	40910
+#Srcs	8
+#snks	15
+#NodeRed	95.3832
+#EdgeRed	94.9914
+#Time	0.11
+#Mem	21.3516
+
+>> com aa-graphs/xz.1b5
+#TT	0.139
+#Nodes	12795
+#Edges	27848
+#Srcs	3
+#snks	5
+#NodeRed	97.1317
+#EdgeRed	96.6209
+#Time	0.074
+#Mem	14.9961
+
+>> com aa-graphs/leela.1b5
+#TT	0.312
+#Nodes	22861
+#Edges	51958
+#Srcs	18
+#snks	22
+#NodeRed	95.9932
+#EdgeRed	95.5021
+#Time	0.178
+#Mem	26.9336
+
+>> com aa-graphs/x264.1b5
+#TT	1.322
+#Nodes	68316
+#Edges	157582
+#Srcs	47
+#snks	67
+#NodeRed	98.343
+#EdgeRed	98.2206
+#Time	0.873
+#Mem	78.1445
+
+>> com aa-graphs/parest.1b5
+#TT	3.977
+#Nodes	120601
+#Edges	259762
+#Srcs	82
+#snks	136
+#NodeRed	96.7687
+#EdgeRed	96.4845
+#Time	3.024
+#Mem	136.445
+
+>> com aa-graphs/povray.1b5
+#TT	2.88
+#Nodes	78052
+#Edges	185288
+#Srcs	32
+#snks	51
+#NodeRed	93.029
+#EdgeRed	91.1403
+#Time	2.231
+#Mem	90.1797

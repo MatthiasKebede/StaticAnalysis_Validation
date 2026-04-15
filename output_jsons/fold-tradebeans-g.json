@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "tradebeans",
+  "suffix": "g",
+  "path": "pa-graphs/tradebeans.g",
+  "stats": [
+    {
+      "Time": 0.588,
+      "Mem": 43.641
+    }
+  ],
+  "NodeRed": 40.592,
+  "EdgeRed": 25.823,
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Sources": 6713,
+  "Sinks": 747,
+  "Avg_Time": 0.588,
+  "Avg_Mem": 43.641,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

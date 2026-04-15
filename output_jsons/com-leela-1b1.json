@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "leela",
+  "suffix": "1b1",
+  "path": "aa-graphs/leela.1b1",
+  "stats": [
+    {
+      "Time": 0.166,
+      "Mem": 27.082
+    }
+  ],
+  "TT": 0.303,
+  "Nodes": 22861,
+  "Edges": 51958,
+  "Srcs": 18,
+  "snks": 22,
+  "NodeRed": 95.8663,
+  "EdgeRed": 95.4752,
+  "Avg_Time": 0.166,
+  "Avg_Mem": 27.082,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

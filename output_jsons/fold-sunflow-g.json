@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "sunflow",
+  "suffix": "g",
+  "path": "pa-graphs/sunflow.g",
+  "stats": [
+    {
+      "Time": 1.4,
+      "Mem": 69.262
+    }
+  ],
+  "NodeRed": 39.925,
+  "EdgeRed": 25.018,
+  "Sources": 10664,
+  "Sinks": 2090,
+  "Nodes": 115608,
+  "Edges": 430460,
+  "Avg_Time": 1.4,
+  "Avg_Mem": 69.262,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

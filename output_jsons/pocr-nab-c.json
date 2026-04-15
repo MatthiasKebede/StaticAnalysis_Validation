@@ -1,0 +1,24 @@
+{
+  "algo": "pocr",
+  "bench": "nab",
+  "suffix": "c",
+  "path": "aa-graphs/nab.c",
+  "stats": [
+    {
+      "Time": 3.953,
+      "Mem": 21.7539
+    }
+  ],
+  "Nodes": 3815,
+  "Edges": 6775,
+  "SumEdges": 749944,
+  "Checks": 35797533,
+  "SEdges": 434513,
+  "SrcSnkPath": 44575,
+  "Avg_Time": 3.953,
+  "Avg_Mem": 21.7539,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

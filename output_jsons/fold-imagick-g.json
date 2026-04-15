@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "imagick",
+  "suffix": "g",
+  "path": "aa-graphs/imagick.g",
+  "stats": [
+    {
+      "Time": 1.112,
+      "Mem": 144.496
+    }
+  ],
+  "Nodes": 120056,
+  "Edges": 303344,
+  "Sources": 3120,
+  "Sinks": 4700,
+  "NodeRed": 34.371,
+  "EdgeRed": 30.33,
+  "Avg_Time": 1.112,
+  "Avg_Mem": 144.496,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

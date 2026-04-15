@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "tradesoap",
+  "suffix": "g",
+  "path": "pa-graphs/tradesoap.g",
+  "stats": [
+    {
+      "Time": 0.662,
+      "Mem": 45.555
+    }
+  ],
+  "NodeRed": 40.592,
+  "EdgeRed": 25.823,
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Sources": 6713,
+  "Sinks": 747,
+  "Avg_Time": 0.662,
+  "Avg_Mem": 45.555,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

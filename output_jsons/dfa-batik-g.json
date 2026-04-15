@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "batik",
+  "suffix": "g",
+  "path": "pa-graphs/batik.g",
+  "stats": [
+    {
+      "Time": 38.948,
+      "Mem": 212.445
+    }
+  ],
+  "Nodes": 199790,
+  "Edges": 902310,
+  "Srcs": 16863,
+  "snks": 17366,
+  "NodeRed": 60.496,
+  "EdgeRed": 67.1382,
+  "ContriEdges": 296515,
+  "FNodes": 230827,
+  "BNodes": 126226,
+  "Avg_Time": 38.948,
+  "Avg_Mem": 212.445,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

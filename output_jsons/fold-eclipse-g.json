@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "eclipse",
+  "suffix": "g",
+  "path": "pa-graphs/eclipse.g",
+  "stats": [
+    {
+      "Time": 1.893,
+      "Mem": 72.996
+    }
+  ],
+  "NodeRed": 42.704,
+  "EdgeRed": 24.949,
+  "Nodes": 119123,
+  "Edges": 488122,
+  "Sources": 10020,
+  "Sinks": 12027,
+  "Avg_Time": 1.893,
+  "Avg_Mem": 72.996,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

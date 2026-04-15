@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "lusearch",
+  "suffix": "1b0",
+  "path": "pa-graphs/lusearch.1b0",
+  "stats": [
+    {
+      "Time": 2.955,
+      "Mem": 58.0859
+    }
+  ],
+  "Nodes": 62110,
+  "Edges": 229392,
+  "Srcs": 53,
+  "snks": 8,
+  "NodeRed": 73.7273,
+  "EdgeRed": 76.4438,
+  "ContriEdges": 54036,
+  "FNodes": 62712,
+  "BNodes": 29059,
+  "Avg_Time": 2.955,
+  "Avg_Mem": 58.0859,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

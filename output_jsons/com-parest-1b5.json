@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "parest",
+  "suffix": "1b5",
+  "path": "aa-graphs/parest.1b5",
+  "stats": [
+    {
+      "Time": 3.024,
+      "Mem": 136.445
+    }
+  ],
+  "TT": 3.977,
+  "Nodes": 120601,
+  "Edges": 259762,
+  "Srcs": 82,
+  "snks": 136,
+  "NodeRed": 96.7687,
+  "EdgeRed": 96.4845,
+  "Avg_Time": 3.024,
+  "Avg_Mem": 136.445,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,9 @@
+{
+    "benchmark": "eclipse",
+    "classes": 10134,
+    "methods": 92150,
+    "app-methods": 6033,
+    "reach-methods": 15992,
+    "reach-app-methods": 3982,
+    "call-edges": 119420
+}

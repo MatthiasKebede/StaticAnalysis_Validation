@@ -1,0 +1,169 @@
+
+>> dfa pa-graphs/avrora.g
+#Nodes	86457
+#Edges	314544
+#Srcs	8282
+#snks	4529
+#NodeRed	62.6149
+#EdgeRed	71.0238
+#ContriEdges	91143
+#Time	5.451
+#Mem	82.0117
+#FNodes	100107
+#BNodes	52672
+
+>> dfa pa-graphs/batik.g
+#Nodes	199790
+#Edges	902310
+#Srcs	16863
+#snks	17366
+#NodeRed	60.496
+#EdgeRed	67.1382
+#ContriEdges	296515
+#Time	39.003
+#Mem	212.441
+#FNodes	230827
+#BNodes	126226
+
+>> dfa pa-graphs/eclipse.g
+#Nodes	119123
+#Edges	488122
+#Srcs	10020
+#snks	12027
+#NodeRed	62.1954
+#EdgeRed	72.5562
+#ContriEdges	133959
+#Time	11.819
+#Mem	118.551
+#FNodes	132926
+#BNodes	70064
+
+>> dfa pa-graphs/fop.g
+#Nodes	370007
+#Edges	1856600
+#Srcs	32099
+#snks	62416
+#NodeRed	53.3039
+#EdgeRed	66.1203
+#ContriEdges	629011
+#Time	209.149
+#Mem	404.262
+#FNodes	418635
+#BNodes	253733
+
+>> dfa pa-graphs/h2.g
+#Nodes	151070
+#Edges	668916
+#Srcs	10924
+#snks	22685
+#NodeRed	56.6698
+#EdgeRed	65.5845
+#ContriEdges	230211
+#Time	22.057
+#Mem	153.359
+#FNodes	168617
+#BNodes	97391
+
+>> dfa pa-graphs/luindex.g
+#Nodes	119191
+#Edges	430822
+#Srcs	8855
+#snks	12564
+#NodeRed	61.6062
+#EdgeRed	71.7268
+#ContriEdges	121807
+#Time	10.509
+#Mem	110.902
+#FNodes	134348
+#BNodes	71059
+
+>> dfa pa-graphs/lusearch.g
+#Nodes	62110
+#Edges	229392
+#Srcs	5391
+#snks	897
+#NodeRed	72.0689
+#EdgeRed	75.9163
+#ContriEdges	55246
+#Time	2.926
+#Mem	58.0352
+#FNodes	69530
+#BNodes	30096
+
+>> dfa pa-graphs/pmd.g
+#Nodes	185812
+#Edges	973112
+#Srcs	13368
+#snks	31232
+#NodeRed	53.9492
+#EdgeRed	59.5702
+#ContriEdges	393427
+#Time	42.593
+#Mem	210.914
+#FNodes	205762
+#BNodes	126262
+
+>> dfa pa-graphs/sunflow.g
+#Nodes	115608
+#Edges	430460
+#Srcs	10664
+#snks	2090
+#NodeRed	72.5114
+#EdgeRed	76.6468
+#ContriEdges	100526
+#Time	9.498
+#Mem	108.402
+#FNodes	129109
+#BNodes	54257
+
+>> dfa pa-graphs/tomcat.g
+#Nodes	66045
+#Edges	244086
+#Srcs	5773
+#snks	747
+#NodeRed	72.1463
+#EdgeRed	75.5414
+#ContriEdges	59700
+#Time	3.343
+#Mem	61.6641
+#FNodes	74194
+#BNodes	32116
+
+>> dfa pa-graphs/tradebeans.g
+#Nodes	74438
+#Edges	273734
+#Srcs	6713
+#snks	747
+#NodeRed	72.8781
+#EdgeRed	75.8243
+#ContriEdges	66177
+#Time	4.022
+#Mem	69.6992
+#FNodes	83112
+#BNodes	35313
+
+>> dfa pa-graphs/tradesoap.g
+#Nodes	74438
+#Edges	273734
+#Srcs	6713
+#snks	747
+#NodeRed	72.8781
+#EdgeRed	75.8243
+#ContriEdges	66177
+#Time	4.301
+#Mem	70.9766
+#FNodes	83112
+#BNodes	35313
+
+>> dfa pa-graphs/xalan.g
+#Nodes	115361
+#Edges	455242
+#Srcs	9189
+#snks	13317
+#NodeRed	61.4558
+#EdgeRed	69.4692
+#ContriEdges	138989
+#Time	10.482
+#Mem	114.457
+#FNodes	126487
+#BNodes	67879

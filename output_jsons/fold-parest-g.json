@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "parest",
+  "suffix": "g",
+  "path": "aa-graphs/parest.g",
+  "stats": [
+    {
+      "Time": 0.915,
+      "Mem": 136.277
+    }
+  ],
+  "Sources": 8290,
+  "Sinks": 13610,
+  "Nodes": 120601,
+  "Edges": 257614,
+  "NodeRed": 44.311,
+  "EdgeRed": 42.707,
+  "Avg_Time": 0.915,
+  "Avg_Mem": 136.277,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,9 @@
+{
+    "benchmark": "sunflow",
+    "classes": 7399,
+    "methods": 69888,
+    "app-methods": 4759,
+    "reach-methods": 16626,
+    "reach-app-methods": 1325,
+    "call-edges": 85458
+}

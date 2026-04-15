@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "cactus",
+  "suffix": "g",
+  "path": "aa-graphs/cactus.g",
+  "stats": [
+    {
+      "Time": 1.196,
+      "Mem": 176.203
+    }
+  ],
+  "Sources": 8211,
+  "Sinks": 11337,
+  "Nodes": 157319,
+  "Edges": 332226,
+  "NodeRed": 39.554,
+  "EdgeRed": 38.513,
+  "Avg_Time": 1.196,
+  "Avg_Mem": 176.203,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,100 @@
+
+>> fold aa-graphs/nab.g
+#Nodes              18151
+#Edges              38918
+#Sources            867
+#Sinks              1501
+#Time               0.109
+#Mem                21.105
+#NodeRed            43.425
+#EdgeRed            41.035
+
+>> fold aa-graphs/xz.g
+#Sources            377
+#Sinks              568
+#Nodes              12795
+#Edges              27194
+#NodeRed            40.438
+#EdgeRed            38.744
+#Time               0.074
+#Mem                14.816
+
+>> fold aa-graphs/cactus.g
+#Nodes              157319
+#Edges              332226
+#Sources            8211
+#Sinks              11337
+#Time               1.248
+#Mem                176.207
+#NodeRed            39.554
+#EdgeRed            38.513
+
+>> fold aa-graphs/leela.g
+#Sources            1884
+#Sinks              2282
+#Nodes              22861
+#Edges              51234
+#NodeRed            39.644
+#EdgeRed            36.187
+#Time               0.139
+#Mem                26.887
+
+>> fold aa-graphs/x264.g
+#Nodes              68316
+#Edges              153608
+#Sources            4748
+#Sinks              6768
+#Time               0.460
+#Mem                78.023
+#NodeRed            36.816
+#EdgeRed            33.058
+
+>> fold aa-graphs/povray.g
+#Nodes              78052
+#Edges              177668
+#Sources            3228
+#Sinks              5138
+#Time               0.618
+#Mem                90.297
+#NodeRed            38.367
+#EdgeRed            34.483
+
+>> fold aa-graphs/parest.g
+#Sources            8290
+#Sinks              13610
+#Nodes              120601
+#Edges              257614
+#NodeRed            44.311
+#EdgeRed            42.707
+#Time               0.922
+#Mem                136.406
+
+>> fold aa-graphs/imagick.g
+#Sources            3120
+#Sinks              4700
+#Nodes              120056
+#Edges              303344
+#NodeRed            34.371
+#EdgeRed            30.330
+#Time               1.112
+#Mem                144.363
+
+>> fold aa-graphs/omnetpp.g
+#Sources            12061
+#Sinks              29887
+#Nodes              244498
+#Edges              514242
+#NodeRed            41.641
+#EdgeRed            40.220
+#Time               2.218
+#Mem                272.633
+
+>> fold aa-graphs/perlbench.g
+#Sources            5906
+#Sinks              17600
+#Nodes              160837
+#Edges              397004
+#NodeRed            40.816
+#EdgeRed            35.428
+#Time               1.609
+#Mem                194.535

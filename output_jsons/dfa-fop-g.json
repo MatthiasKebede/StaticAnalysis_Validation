@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "fop",
+  "suffix": "g",
+  "path": "pa-graphs/fop.g",
+  "stats": [
+    {
+      "Time": 214.795,
+      "Mem": 404.023
+    }
+  ],
+  "Nodes": 370007,
+  "Edges": 1856600,
+  "Srcs": 32099,
+  "snks": 62416,
+  "NodeRed": 53.3039,
+  "EdgeRed": 66.1203,
+  "ContriEdges": 629011,
+  "FNodes": 418635,
+  "BNodes": 253733,
+  "Avg_Time": 214.795,
+  "Avg_Mem": 404.023,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

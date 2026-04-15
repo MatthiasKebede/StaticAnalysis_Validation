@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "eclipse",
+  "suffix": "1b2",
+  "path": "pa-graphs/eclipse.1b2",
+  "stats": [
+    {
+      "Time": 11.921,
+      "Mem": 115.23
+    }
+  ],
+  "Nodes": 119123,
+  "Edges": 488122,
+  "Srcs": 100,
+  "snks": 120,
+  "NodeRed": 73.3192,
+  "EdgeRed": 76.9928,
+  "ContriEdges": 112303,
+  "FNodes": 121941,
+  "BNodes": 56808,
+  "Avg_Time": 11.921,
+  "Avg_Mem": 115.23,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

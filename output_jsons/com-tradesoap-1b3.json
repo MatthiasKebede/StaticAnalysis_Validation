@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "tradesoap",
+  "suffix": "1b3",
+  "path": "pa-graphs/tradesoap.1b3",
+  "stats": [
+    {
+      "Time": 1.341,
+      "Mem": 43.4766
+    }
+  ],
+  "TT": 1.973,
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Srcs": 67,
+  "snks": 7,
+  "NodeRed": 100,
+  "EdgeRed": 100,
+  "Avg_Time": 1.341,
+  "Avg_Mem": 43.4766,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

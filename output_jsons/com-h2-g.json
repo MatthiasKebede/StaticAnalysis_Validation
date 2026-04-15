@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "h2",
+  "suffix": "g",
+  "path": "pa-graphs/h2.g",
+  "stats": [
+    {
+      "Time": 10.134,
+      "Mem": 99.207
+    }
+  ],
+  "TT": 12.986,
+  "Nodes": 151070,
+  "Edges": 668916,
+  "Srcs": 10924,
+  "snks": 22685,
+  "NodeRed": 72.9927,
+  "EdgeRed": 74.7883,
+  "Avg_Time": 10.134,
+  "Avg_Mem": 99.207,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "omnetpp",
+  "suffix": "g",
+  "path": "aa-graphs/omnetpp.g",
+  "stats": [
+    {
+      "Time": 25.387,
+      "Mem": 272.66
+    }
+  ],
+  "TT": 27.413,
+  "Nodes": 244498,
+  "Edges": 521674,
+  "Srcs": 12061,
+  "snks": 29887,
+  "NodeRed": 76.6742,
+  "EdgeRed": 79.7732,
+  "Avg_Time": 25.387,
+  "Avg_Mem": 272.66,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

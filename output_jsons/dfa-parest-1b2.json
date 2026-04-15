@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "parest",
+  "suffix": "1b2",
+  "path": "aa-graphs/parest.1b2",
+  "stats": [
+    {
+      "Time": 7.341,
+      "Mem": 97.668
+    }
+  ],
+  "Nodes": 120601,
+  "Edges": 259762,
+  "Srcs": 82,
+  "snks": 136,
+  "NodeRed": 94.1186,
+  "EdgeRed": 93.8925,
+  "ContriEdges": 15865,
+  "FNodes": 55555,
+  "BNodes": 12855,
+  "Avg_Time": 7.341,
+  "Avg_Mem": 97.668,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

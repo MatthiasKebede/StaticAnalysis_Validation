@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "tradebeans",
+  "suffix": "1b3",
+  "path": "pa-graphs/tradebeans.1b3",
+  "stats": [
+    {
+      "Time": 4.025,
+      "Mem": 68.7383
+    }
+  ],
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Srcs": 67,
+  "snks": 7,
+  "NodeRed": 74.0657,
+  "EdgeRed": 76.2163,
+  "ContriEdges": 65104,
+  "FNodes": 74715,
+  "BNodes": 34429,
+  "Avg_Time": 4.025,
+  "Avg_Mem": 68.7383,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

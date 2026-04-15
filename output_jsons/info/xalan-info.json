@@ -1,0 +1,9 @@
+{
+    "benchmark": "xalan",
+    "classes": 10841,
+    "methods": 104690,
+    "app-methods": 21333,
+    "reach-methods": 15062,
+    "reach-app-methods": 6036,
+    "call-edges": 89302
+}

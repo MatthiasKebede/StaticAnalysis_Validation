@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "sunflow",
+  "suffix": "1b7",
+  "path": "pa-graphs/sunflow.1b7",
+  "stats": [
+    {
+      "Time": 9.5,
+      "Mem": 108.074
+    }
+  ],
+  "Nodes": 115608,
+  "Edges": 430460,
+  "Srcs": 106,
+  "snks": 20,
+  "NodeRed": 75.0355,
+  "EdgeRed": 77.5582,
+  "ContriEdges": 96603,
+  "FNodes": 114828,
+  "BNodes": 51318,
+  "Avg_Time": 9.5,
+  "Avg_Mem": 108.074,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

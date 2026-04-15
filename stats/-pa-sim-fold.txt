@@ -1,0 +1,12 @@
+
+>> fold pa-graphs/avrora.g
+#Time               0.507
+#Mem                54.566
+#NodeRed            40.147
+#EdgeRed            25.781
+#Nodes              86457
+#Edges              314544
+#Sources            8282
+#Sinks              4529
+
+>> fold pa-graphs/batik.g

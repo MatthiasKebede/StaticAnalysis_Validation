@@ -1,0 +1,130 @@
+
+>> dfa aa-graphs/nab.g
+#Nodes	18151
+#Edges	40910
+#Srcs	867
+#snks	1501
+#NodeRed	65.809
+#EdgeRed	74.6786
+#ContriEdges	10359
+#Time	0.158
+#Mem	15.0469
+#FNodes	19899
+#BNodes	8948
+
+>> dfa aa-graphs/xz.g
+#Nodes	12795
+#Edges	27848
+#Srcs	377
+#snks	568
+#NodeRed	78.5072
+#EdgeRed	80.3433
+#ContriEdges	5474
+#Time	0.105
+#Mem	10.8789
+#FNodes	12158
+#BNodes	4138
+
+>> dfa aa-graphs/cactus.g
+#Nodes	157319
+#Edges	335256
+#Srcs	8211
+#snks	11337
+#NodeRed	49.4142
+#EdgeRed	48.6297
+#ContriEdges	172222
+#Time	14.467
+#Mem	129.578
+#FNodes	210640
+#BNodes	138213
+
+>> dfa aa-graphs/leela.g
+#Nodes	22861
+#Edges	51958
+#Srcs	1884
+#snks	2282
+#NodeRed	46.0129
+#EdgeRed	59.2825
+#ContriEdges	21156
+#Time	0.296
+#Mem	20.6758
+#FNodes	33352
+#BNodes	17630
+
+>> dfa aa-graphs/x264.g
+#Nodes	68316
+#Edges	157582
+#Srcs	4748
+#snks	6768
+#NodeRed	57.114
+#EdgeRed	70.4979
+#ContriEdges	46490
+#Time	1.348
+#Mem	57.0039
+#FNodes	87805
+#BNodes	38258
+
+>> dfa aa-graphs/povray.g
+#Nodes	78052
+#Edges	185288
+#Srcs	3228
+#snks	5138
+#NodeRed	67.4397
+#EdgeRed	71.3899
+#ContriEdges	53011
+#Time	3.412
+#Mem	63.6172
+#FNodes	86537
+#BNodes	40628
+
+>> dfa aa-graphs/parest.g
+#Nodes	120601
+#Edges	259762
+#Srcs	8290
+#snks	13610
+#NodeRed	56.9174
+#EdgeRed	67.8856
+#ContriEdges	83421
+#Time	11.302
+#Mem	101.141
+#FNodes	146337
+#BNodes	73685
+
+>> dfa aa-graphs/imagick.g
+#Nodes	120056
+#Edges	322144
+#Srcs	3120
+#snks	4700
+#NodeRed	72.6228
+#EdgeRed	74.4757
+#ContriEdges	82225
+#Time	7.915
+#Mem	100.422
+#FNodes	139410
+#BNodes	49773
+
+>> dfa aa-graphs/omnetpp.g
+#Nodes	244498
+#Edges	521674
+#Srcs	12061
+#snks	29887
+#NodeRed	60.7473
+#EdgeRed	68.5349
+#ContriEdges	164145
+#Time	47.842
+#Mem	201.293
+#FNodes	253666
+#BNodes	137836
+
+>> dfa aa-graphs/perlbench.g
+#Nodes	160837
+#Edges	424272
+#Srcs	5906
+#snks	17600
+#NodeRed	46.1001
+#EdgeRed	47.1396
+#ContriEdges	224272
+#Time	28.039
+#Mem	140.453
+#FNodes	227856
+#BNodes	149282

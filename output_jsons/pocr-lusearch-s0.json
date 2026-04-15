@@ -1,0 +1,24 @@
+{
+  "algo": "pocr",
+  "bench": "lusearch",
+  "suffix": "s0",
+  "path": "pa-graphs/lusearch.s0",
+  "stats": [
+    {
+      "Time": 674.115,
+      "Mem": 646.652
+    }
+  ],
+  "Nodes": 17348,
+  "Edges": 55174,
+  "SrcSnkPath": 47041,
+  "SumEdges": 25587503,
+  "Checks": 2541723759,
+  "SEdges": 1867343,
+  "Avg_Time": 674.115,
+  "Avg_Mem": 646.652,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "luindex",
+  "suffix": "1b2",
+  "path": "pa-graphs/luindex.1b2",
+  "stats": [
+    {
+      "Time": 10.159,
+      "Mem": 110.254
+    }
+  ],
+  "Nodes": 119191,
+  "Edges": 430822,
+  "Srcs": 88,
+  "snks": 125,
+  "NodeRed": 73.4049,
+  "EdgeRed": 75.8227,
+  "ContriEdges": 104161,
+  "FNodes": 124716,
+  "BNodes": 56971,
+  "Avg_Time": 10.159,
+  "Avg_Mem": 110.254,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "imagick",
+  "suffix": "g",
+  "path": "aa-graphs/imagick.g",
+  "stats": [
+    {
+      "Time": 7.915,
+      "Mem": 100.422
+    }
+  ],
+  "Nodes": 120056,
+  "Edges": 322144,
+  "Srcs": 3120,
+  "snks": 4700,
+  "NodeRed": 72.6228,
+  "EdgeRed": 74.4757,
+  "ContriEdges": 82225,
+  "FNodes": 139410,
+  "BNodes": 49773,
+  "Avg_Time": 7.915,
+  "Avg_Mem": 100.422,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

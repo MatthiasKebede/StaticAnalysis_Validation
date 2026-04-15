@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "nab",
+  "suffix": "g",
+  "path": "aa-graphs/nab.g",
+  "stats": [
+    {
+      "Time": 0.107,
+      "Mem": 21.094
+    }
+  ],
+  "Sources": 867,
+  "Sinks": 1501,
+  "Nodes": 18151,
+  "Edges": 38918,
+  "NodeRed": 43.425,
+  "EdgeRed": 41.035,
+  "Avg_Time": 0.107,
+  "Avg_Mem": 21.094,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

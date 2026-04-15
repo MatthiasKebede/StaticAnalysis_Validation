@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "luindex",
+  "suffix": "1b3",
+  "path": "pa-graphs/luindex.1b3",
+  "stats": [
+    {
+      "Time": 5.098,
+      "Mem": 71.7734
+    }
+  ],
+  "TT": 6.502,
+  "Nodes": 119191,
+  "Edges": 430822,
+  "Srcs": 88,
+  "snks": 125,
+  "NodeRed": 83.2009,
+  "EdgeRed": 82.5287,
+  "Avg_Time": 5.098,
+  "Avg_Mem": 71.7734,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

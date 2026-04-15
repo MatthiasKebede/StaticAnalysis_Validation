@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "pmd",
+  "suffix": "g",
+  "path": "pa-graphs/pmd.g",
+  "stats": [
+    {
+      "Time": 44.148,
+      "Mem": 209.152
+    }
+  ],
+  "Nodes": 185812,
+  "Edges": 973112,
+  "Srcs": 13368,
+  "snks": 31232,
+  "NodeRed": 53.9492,
+  "EdgeRed": 59.5702,
+  "ContriEdges": 393427,
+  "FNodes": 205762,
+  "BNodes": 126262,
+  "Avg_Time": 44.148,
+  "Avg_Mem": 209.152,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

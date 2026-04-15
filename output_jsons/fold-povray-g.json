@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "povray",
+  "suffix": "g",
+  "path": "aa-graphs/povray.g",
+  "stats": [
+    {
+      "Time": 0.623,
+      "Mem": 90.375
+    }
+  ],
+  "Sources": 3228,
+  "Sinks": 5138,
+  "Nodes": 78052,
+  "Edges": 177668,
+  "NodeRed": 38.367,
+  "EdgeRed": 34.483,
+  "Avg_Time": 0.623,
+  "Avg_Mem": 90.375,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

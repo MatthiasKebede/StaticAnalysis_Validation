@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "x264",
+  "suffix": "1b5",
+  "path": "aa-graphs/x264.1b5",
+  "stats": [
+    {
+      "Time": 0.873,
+      "Mem": 78.1445
+    }
+  ],
+  "TT": 1.322,
+  "Nodes": 68316,
+  "Edges": 157582,
+  "Srcs": 47,
+  "snks": 67,
+  "NodeRed": 98.343,
+  "EdgeRed": 98.2206,
+  "Avg_Time": 0.873,
+  "Avg_Mem": 78.1445,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

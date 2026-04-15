@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "nab",
+  "suffix": "1b2",
+  "path": "aa-graphs/nab.1b2",
+  "stats": [
+    {
+      "Time": 0.131,
+      "Mem": 14.7656
+    }
+  ],
+  "Nodes": 18151,
+  "Edges": 40910,
+  "Srcs": 8,
+  "snks": 15,
+  "NodeRed": 91.8737,
+  "EdgeRed": 91.5277,
+  "ContriEdges": 3466,
+  "FNodes": 11300,
+  "BNodes": 2749,
+  "Avg_Time": 0.131,
+  "Avg_Mem": 14.7656,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

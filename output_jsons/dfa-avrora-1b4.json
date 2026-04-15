@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "avrora",
+  "suffix": "1b4",
+  "path": "pa-graphs/avrora.1b4",
+  "stats": [
+    {
+      "Time": 5.899,
+      "Mem": 81.6445
+    }
+  ],
+  "Nodes": 86457,
+  "Edges": 314544,
+  "Srcs": 82,
+  "snks": 45,
+  "NodeRed": 69.0921,
+  "EdgeRed": 73.6918,
+  "ContriEdges": 82751,
+  "FNodes": 92511,
+  "BNodes": 47072,
+  "Avg_Time": 5.899,
+  "Avg_Mem": 81.6445,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "perlbench",
+  "suffix": "g",
+  "path": "aa-graphs/perlbench.g",
+  "stats": [
+    {
+      "Time": 28.039,
+      "Mem": 140.453
+    }
+  ],
+  "Nodes": 160837,
+  "Edges": 424272,
+  "Srcs": 5906,
+  "snks": 17600,
+  "NodeRed": 46.1001,
+  "EdgeRed": 47.1396,
+  "ContriEdges": 224272,
+  "FNodes": 227856,
+  "BNodes": 149282,
+  "Avg_Time": 28.039,
+  "Avg_Mem": 140.453,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

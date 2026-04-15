@@ -1,0 +1,10 @@
+
+>> pocr pa-graphs/lusearch.g
+#Nodes	62110
+#Edges	229276
+AnalysisTime	3062.81
+VmrssInMB	2342.01
+#SumEdges	184631919
+#Checks	21538511927
+#SEdges	5214126
+#SrcSnkPath	47041

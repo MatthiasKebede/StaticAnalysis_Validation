@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "tradesoap",
+  "suffix": "1b2",
+  "path": "pa-graphs/tradesoap.1b2",
+  "stats": [
+    {
+      "Time": 3.788,
+      "Mem": 68.7695
+    }
+  ],
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Srcs": 67,
+  "snks": 7,
+  "NodeRed": 74.0751,
+  "EdgeRed": 76.2233,
+  "ContriEdges": 65085,
+  "FNodes": 74660,
+  "BNodes": 34422,
+  "Avg_Time": 3.788,
+  "Avg_Mem": 68.7695,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

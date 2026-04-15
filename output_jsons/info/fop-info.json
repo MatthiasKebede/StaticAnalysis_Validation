@@ -1,0 +1,9 @@
+{
+    "benchmark": "fop",
+    "classes": 12871,
+    "methods": 114539,
+    "app-methods": 47951,
+    "reach-methods": 49629,
+    "reach-app-methods": 30197,
+    "call-edges": 365897
+}

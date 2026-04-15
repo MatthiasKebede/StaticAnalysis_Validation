@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "cactus",
+  "suffix": "g",
+  "path": "aa-graphs/cactus.g",
+  "stats": [
+    {
+      "Time": 7.871,
+      "Mem": 176.148
+    }
+  ],
+  "TT": 8.996,
+  "Nodes": 157319,
+  "Edges": 335256,
+  "Srcs": 8211,
+  "snks": 11337,
+  "NodeRed": 71.601,
+  "EdgeRed": 68.4247,
+  "Avg_Time": 7.871,
+  "Avg_Mem": 176.148,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

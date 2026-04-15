@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "tomcat",
+  "suffix": "g",
+  "path": "pa-graphs/tomcat.g",
+  "stats": [
+    {
+      "Time": 0.499,
+      "Mem": 38.699
+    }
+  ],
+  "NodeRed": 41.228,
+  "EdgeRed": 25.896,
+  "Sources": 5773,
+  "Sinks": 747,
+  "Nodes": 66045,
+  "Edges": 244086,
+  "Avg_Time": 0.499,
+  "Avg_Mem": 38.699,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

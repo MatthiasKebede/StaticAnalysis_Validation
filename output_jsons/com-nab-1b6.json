@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "nab",
+  "suffix": "1b6",
+  "path": "aa-graphs/nab.1b6",
+  "stats": [
+    {
+      "Time": 0.105,
+      "Mem": 21.2148
+    }
+  ],
+  "TT": 0.199,
+  "Nodes": 18151,
+  "Edges": 40910,
+  "Srcs": 8,
+  "snks": 15,
+  "NodeRed": 95.2014,
+  "EdgeRed": 94.8521,
+  "Avg_Time": 0.105,
+  "Avg_Mem": 21.2148,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

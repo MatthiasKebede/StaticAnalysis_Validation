@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "batik",
+  "suffix": "g",
+  "path": "pa-graphs/batik.g",
+  "stats": [
+    {
+      "Time": 23.111,
+      "Mem": 127.691
+    }
+  ],
+  "TT": 29.347,
+  "Nodes": 199790,
+  "Edges": 902310,
+  "Srcs": 16863,
+  "snks": 17366,
+  "NodeRed": 75.7936,
+  "EdgeRed": 74.7145,
+  "Avg_Time": 23.111,
+  "Avg_Mem": 127.691,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "cactus",
+  "suffix": "g",
+  "path": "aa-graphs/cactus.g",
+  "stats": [
+    {
+      "Time": 14.467,
+      "Mem": 129.578
+    }
+  ],
+  "Nodes": 157319,
+  "Edges": 335256,
+  "Srcs": 8211,
+  "snks": 11337,
+  "NodeRed": 49.4142,
+  "EdgeRed": 48.6297,
+  "ContriEdges": 172222,
+  "FNodes": 210640,
+  "BNodes": 138213,
+  "Avg_Time": 14.467,
+  "Avg_Mem": 129.578,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "lusearch",
+  "suffix": "g",
+  "path": "pa-graphs/lusearch.g",
+  "stats": [
+    {
+      "Time": 0.552,
+      "Mem": 37.02
+    }
+  ],
+  "NodeRed": 41.042,
+  "EdgeRed": 25.829,
+  "Nodes": 62110,
+  "Edges": 229392,
+  "Sources": 5391,
+  "Sinks": 897,
+  "Avg_Time": 0.552,
+  "Avg_Mem": 37.02,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

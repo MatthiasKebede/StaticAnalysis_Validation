@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "tradebeans",
+  "suffix": "1b5",
+  "path": "pa-graphs/tradebeans.1b5",
+  "stats": [
+    {
+      "Time": 2.092,
+      "Mem": 43.3477
+    }
+  ],
+  "TT": 2.782,
+  "Nodes": 74438,
+  "Edges": 273734,
+  "Srcs": 67,
+  "snks": 7,
+  "NodeRed": 83.3096,
+  "EdgeRed": 82.3844,
+  "Avg_Time": 2.092,
+  "Avg_Mem": 43.3477,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

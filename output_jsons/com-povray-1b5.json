@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "povray",
+  "suffix": "1b5",
+  "path": "aa-graphs/povray.1b5",
+  "stats": [
+    {
+      "Time": 2.231,
+      "Mem": 90.1797
+    }
+  ],
+  "TT": 2.88,
+  "Nodes": 78052,
+  "Edges": 185288,
+  "Srcs": 32,
+  "snks": 51,
+  "NodeRed": 93.029,
+  "EdgeRed": 91.1403,
+  "Avg_Time": 2.231,
+  "Avg_Mem": 90.1797,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

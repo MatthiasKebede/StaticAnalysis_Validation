@@ -1,0 +1,9 @@
+{
+    "benchmark": "pmd",
+    "classes": 9954,
+    "methods": 94720,
+    "app-methods": 28425,
+    "reach-methods": 24918,
+    "reach-app-methods": 14214,
+    "call-edges": 210710
+}

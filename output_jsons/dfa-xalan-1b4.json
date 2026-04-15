@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "xalan",
+  "suffix": "1b4",
+  "path": "pa-graphs/xalan.1b4",
+  "stats": [
+    {
+      "Time": 9.863,
+      "Mem": 110.859
+    }
+  ],
+  "Nodes": 115361,
+  "Edges": 455242,
+  "Srcs": 91,
+  "snks": 133,
+  "NodeRed": 73.4624,
+  "EdgeRed": 75.8506,
+  "ContriEdges": 109938,
+  "FNodes": 117566,
+  "BNodes": 54016,
+  "Avg_Time": 9.863,
+  "Avg_Mem": 110.859,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

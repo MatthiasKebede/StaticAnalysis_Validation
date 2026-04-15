@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "pmd",
+  "suffix": "g",
+  "path": "pa-graphs/pmd.g",
+  "stats": [
+    {
+      "Time": 20.628,
+      "Mem": 126.711
+    }
+  ],
+  "TT": 26.46,
+  "Nodes": 185812,
+  "Edges": 973112,
+  "Srcs": 13368,
+  "snks": 31232,
+  "NodeRed": 72.2106,
+  "EdgeRed": 69.0374,
+  "Avg_Time": 20.628,
+  "Avg_Mem": 126.711,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

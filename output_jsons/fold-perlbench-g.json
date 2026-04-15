@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "perlbench",
+  "suffix": "g",
+  "path": "aa-graphs/perlbench.g",
+  "stats": [
+    {
+      "Time": 1.683,
+      "Mem": 194.465
+    }
+  ],
+  "Nodes": 160837,
+  "Edges": 397004,
+  "Sources": 5906,
+  "Sinks": 17600,
+  "NodeRed": 40.816,
+  "EdgeRed": 35.428,
+  "Avg_Time": 1.683,
+  "Avg_Mem": 194.465,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

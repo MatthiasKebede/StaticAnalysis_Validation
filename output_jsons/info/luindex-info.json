@@ -1,0 +1,9 @@
+{
+    "benchmark": "luindex",
+    "classes": 8433,
+    "methods": 77106,
+    "app-methods": 9549,
+    "reach-methods": 16994,
+    "reach-app-methods": 5410,
+    "call-edges": 97088
+}

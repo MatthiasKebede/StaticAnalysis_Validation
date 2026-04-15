@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "povray",
+  "suffix": "1b6",
+  "path": "aa-graphs/povray.1b6",
+  "stats": [
+    {
+      "Time": 3.083,
+      "Mem": 62.625
+    }
+  ],
+  "Nodes": 78052,
+  "Edges": 185288,
+  "Srcs": 32,
+  "snks": 51,
+  "NodeRed": 85.7595,
+  "EdgeRed": 82.8526,
+  "ContriEdges": 31772,
+  "FNodes": 65158,
+  "BNodes": 22261,
+  "Avg_Time": 3.083,
+  "Avg_Mem": 62.625,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

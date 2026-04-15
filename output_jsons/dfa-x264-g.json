@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "x264",
+  "suffix": "g",
+  "path": "aa-graphs/x264.g",
+  "stats": [
+    {
+      "Time": 1.348,
+      "Mem": 57.0039
+    }
+  ],
+  "Nodes": 68316,
+  "Edges": 157582,
+  "Srcs": 4748,
+  "snks": 6768,
+  "NodeRed": 57.114,
+  "EdgeRed": 70.4979,
+  "ContriEdges": 46490,
+  "FNodes": 87805,
+  "BNodes": 38258,
+  "Avg_Time": 1.348,
+  "Avg_Mem": 57.0039,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

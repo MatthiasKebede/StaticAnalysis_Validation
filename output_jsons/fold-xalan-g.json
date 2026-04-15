@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "xalan",
+  "suffix": "g",
+  "path": "pa-graphs/xalan.g",
+  "stats": [
+    {
+      "Time": 1.693,
+      "Mem": 70.055
+    }
+  ],
+  "NodeRed": 37.143,
+  "EdgeRed": 22.849,
+  "Nodes": 115361,
+  "Edges": 455242,
+  "Sources": 9189,
+  "Sinks": 13317,
+  "Avg_Time": 1.693,
+  "Avg_Mem": 70.055,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

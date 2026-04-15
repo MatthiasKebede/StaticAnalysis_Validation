@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "omnetpp",
+  "suffix": "g",
+  "path": "aa-graphs/omnetpp.g",
+  "stats": [
+    {
+      "Time": 47.842,
+      "Mem": 201.293
+    }
+  ],
+  "Nodes": 244498,
+  "Edges": 521674,
+  "Srcs": 12061,
+  "snks": 29887,
+  "NodeRed": 60.7473,
+  "EdgeRed": 68.5349,
+  "ContriEdges": 164145,
+  "FNodes": 253666,
+  "BNodes": 137836,
+  "Avg_Time": 47.842,
+  "Avg_Mem": 201.293,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,9 @@
+{
+    "benchmark": "jython",
+    "classes": 14190,
+    "methods": 131466,
+    "app-methods": 58678,
+    "reach-methods": 46514,
+    "reach-app-methods": 32536,
+    "call-edges": 6816137
+}

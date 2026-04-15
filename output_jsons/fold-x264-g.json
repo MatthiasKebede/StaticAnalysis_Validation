@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "x264",
+  "suffix": "g",
+  "path": "aa-graphs/x264.g",
+  "stats": [
+    {
+      "Time": 0.461,
+      "Mem": 78.078
+    }
+  ],
+  "Nodes": 68316,
+  "Edges": 153608,
+  "Sources": 4748,
+  "Sinks": 6768,
+  "NodeRed": 36.816,
+  "EdgeRed": 33.058,
+  "Avg_Time": 0.461,
+  "Avg_Mem": 78.078,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

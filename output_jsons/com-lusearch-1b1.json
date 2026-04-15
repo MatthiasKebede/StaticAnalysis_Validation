@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "lusearch",
+  "suffix": "1b1",
+  "path": "pa-graphs/lusearch.1b1",
+  "stats": [
+    {
+      "Time": 1.545,
+      "Mem": 37.0039
+    }
+  ],
+  "TT": 2.062,
+  "Nodes": 62110,
+  "Edges": 229392,
+  "Srcs": 53,
+  "snks": 8,
+  "NodeRed": 82.9689,
+  "EdgeRed": 82.6197,
+  "Avg_Time": 1.545,
+  "Avg_Mem": 37.0039,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "avrora",
+  "suffix": "1b5",
+  "path": "pa-graphs/avrora.1b5",
+  "stats": [
+    {
+      "Time": 2.778,
+      "Mem": 54.4727
+    }
+  ],
+  "TT": 3.877,
+  "Nodes": 86457,
+  "Edges": 314544,
+  "Srcs": 82,
+  "snks": 45,
+  "NodeRed": 79.8501,
+  "EdgeRed": 80.8138,
+  "Avg_Time": 2.778,
+  "Avg_Mem": 54.4727,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

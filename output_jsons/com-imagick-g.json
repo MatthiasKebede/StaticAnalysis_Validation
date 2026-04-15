@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "imagick",
+  "suffix": "g",
+  "path": "aa-graphs/imagick.g",
+  "stats": [
+    {
+      "Time": 8.351,
+      "Mem": 144.41
+    }
+  ],
+  "TT": 9.404,
+  "Nodes": 120056,
+  "Edges": 322144,
+  "Srcs": 3120,
+  "snks": 4700,
+  "NodeRed": 85.1011,
+  "EdgeRed": 86.3164,
+  "Avg_Time": 8.351,
+  "Avg_Mem": 144.41,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

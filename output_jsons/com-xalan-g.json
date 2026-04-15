@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "xalan",
+  "suffix": "g",
+  "path": "pa-graphs/xalan.g",
+  "stats": [
+    {
+      "Time": 5.314,
+      "Mem": 70.0273
+    }
+  ],
+  "TT": 6.867,
+  "Nodes": 115361,
+  "Edges": 455242,
+  "Srcs": 9189,
+  "snks": 13317,
+  "NodeRed": 73.8829,
+  "EdgeRed": 76.1764,
+  "Avg_Time": 5.314,
+  "Avg_Mem": 70.0273,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

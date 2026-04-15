@@ -1,0 +1,10 @@
+
+>> pocr aa-graphs/nab.c
+#Nodes	3815
+#Edges	6775
+AnalysisTime	3.953
+VmrssInMB	21.7539
+#SumEdges	749944
+#Checks	35797533
+#SEdges	434513
+#SrcSnkPath	44575

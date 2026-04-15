@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "h2",
+  "suffix": "1b2",
+  "path": "pa-graphs/h2.1b2",
+  "stats": [
+    {
+      "Time": 19.847,
+      "Mem": 152.938
+    }
+  ],
+  "Nodes": 151070,
+  "Edges": 668916,
+  "Srcs": 109,
+  "snks": 226,
+  "NodeRed": 73.6619,
+  "EdgeRed": 73.7487,
+  "ContriEdges": 175599,
+  "FNodes": 157405,
+  "BNodes": 71656,
+  "Avg_Time": 19.847,
+  "Avg_Mem": 152.938,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

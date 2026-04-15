@@ -1,0 +1,130 @@
+
+>> fold pa-graphs/avrora.g
+#NodeRed            40.147
+#EdgeRed            25.781
+#Time               1.018
+#Mem                54.504
+#Sources            8282
+#Sinks              4529
+#Nodes              86457
+#Edges              314544
+
+>> fold pa-graphs/batik.g
+#NodeRed            40.204
+#EdgeRed            21.618
+#Time               6.371
+#Mem                127.930
+#Sources            16863
+#Sinks              17366
+#Nodes              199790
+#Edges              902310
+
+>> fold pa-graphs/eclipse.g
+#Time               1.999
+#Mem                73.020
+#NodeRed            42.704
+#EdgeRed            24.949
+#Nodes              119123
+#Edges              488122
+#Sources            10020
+#Sinks              12027
+
+>> fold pa-graphs/fop.g
+#Time               35.234
+#Mem                250.789
+#NodeRed            40.064
+#EdgeRed            20.426
+#Nodes              370007
+#Edges              1856600
+#Sources            32099
+#Sinks              62416
+
+>> fold pa-graphs/h2.g
+#Time               3.114
+#Mem                97.773
+#NodeRed            39.134
+#EdgeRed            25.320
+#Nodes              151070
+#Edges              668916
+#Sources            10924
+#Sinks              22685
+
+>> fold pa-graphs/luindex.g
+#NodeRed            39.810
+#EdgeRed            25.737
+#Time               1.629
+#Mem                72.004
+#Sources            8855
+#Sinks              12564
+#Nodes              119191
+#Edges              430822
+
+>> fold pa-graphs/lusearch.g
+#NodeRed            41.042
+#EdgeRed            25.829
+#Time               0.494
+#Mem                37.020
+#Sources            5391
+#Sinks              897
+#Nodes              62110
+#Edges              229392
+
+>> fold pa-graphs/pmd.g
+#NodeRed            40.500
+#EdgeRed            23.512
+#Time               7.023
+#Mem                126.797
+#Sources            13368
+#Sinks              31232
+#Nodes              185812
+#Edges              973112
+
+>> fold pa-graphs/sunflow.g
+#NodeRed            39.925
+#EdgeRed            25.018
+#Time               1.598
+#Mem                69.324
+#Sources            10664
+#Sinks              2090
+#Nodes              115608
+#Edges              430460
+
+>> fold pa-graphs/tomcat.g
+#Time               0.619
+#Mem                38.719
+#NodeRed            41.228
+#EdgeRed            25.896
+#Nodes              66045
+#Edges              244086
+#Sources            5773
+#Sinks              747
+
+>> fold pa-graphs/tradebeans.g
+#NodeRed            40.592
+#EdgeRed            25.823
+#Time               0.652
+#Mem                43.543
+#Sources            6713
+#Sinks              747
+#Nodes              74438
+#Edges              273734
+
+>> fold pa-graphs/tradesoap.g
+#NodeRed            40.592
+#EdgeRed            25.823
+#Time               0.746
+#Mem                43.586
+#Sources            6713
+#Sinks              747
+#Nodes              74438
+#Edges              273734
+
+>> fold pa-graphs/xalan.g
+#Time               1.687
+#Mem                70.023
+#NodeRed            37.143
+#EdgeRed            22.849
+#Nodes              115361
+#Edges              455242
+#Sources            9189
+#Sinks              13317

@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "batik",
+  "suffix": "g",
+  "path": "pa-graphs/batik.g",
+  "stats": [
+    {
+      "Time": 6.134,
+      "Mem": 128.492
+    }
+  ],
+  "NodeRed": 40.204,
+  "EdgeRed": 21.618,
+  "Sources": 16863,
+  "Sinks": 17366,
+  "Nodes": 199790,
+  "Edges": 902310,
+  "Avg_Time": 6.134,
+  "Avg_Mem": 128.492,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

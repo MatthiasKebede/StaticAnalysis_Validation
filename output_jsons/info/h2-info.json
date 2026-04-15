@@ -1,0 +1,9 @@
+{
+    "benchmark": "h2",
+    "classes": 10712,
+    "methods": 113706,
+    "app-methods": 27442,
+    "reach-methods": 21343,
+    "reach-app-methods": 9769,
+    "call-edges": 155903
+}

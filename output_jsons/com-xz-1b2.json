@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "xz",
+  "suffix": "1b2",
+  "path": "aa-graphs/xz.1b2",
+  "stats": [
+    {
+      "Time": 0.081,
+      "Mem": 14.8906
+    }
+  ],
+  "TT": 0.154,
+  "Nodes": 12795,
+  "Edges": 27848,
+  "Srcs": 3,
+  "snks": 5,
+  "NodeRed": 97.0926,
+  "EdgeRed": 96.5922,
+  "Avg_Time": 0.081,
+  "Avg_Mem": 14.8906,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

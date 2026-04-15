@@ -1,0 +1,9 @@
+{
+    "benchmark": "batik",
+    "classes": 11858,
+    "methods": 108021,
+    "app-methods": 25244,
+    "reach-methods": 29378,
+    "reach-app-methods": 10671,
+    "call-edges": 173500
+}

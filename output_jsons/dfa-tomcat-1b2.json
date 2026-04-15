@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "tomcat",
+  "suffix": "1b2",
+  "path": "pa-graphs/tomcat.1b2",
+  "stats": [
+    {
+      "Time": 3.034,
+      "Mem": 61.4453
+    }
+  ],
+  "Nodes": 66045,
+  "Edges": 244086,
+  "Srcs": 57,
+  "snks": 7,
+  "NodeRed": 73.4863,
+  "EdgeRed": 75.9749,
+  "ContriEdges": 58642,
+  "FNodes": 66901,
+  "BNodes": 31231,
+  "Avg_Time": 3.034,
+  "Avg_Mem": 61.4453,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

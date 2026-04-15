@@ -1,0 +1,27 @@
+{
+  "algo": "dfa",
+  "bench": "leela",
+  "suffix": "1b0",
+  "path": "aa-graphs/leela.1b0",
+  "stats": [
+    {
+      "Time": 0.185,
+      "Mem": 19.7461
+    }
+  ],
+  "Nodes": 22861,
+  "Edges": 51958,
+  "Srcs": 18,
+  "snks": 22,
+  "NodeRed": 92.8043,
+  "EdgeRed": 92.4824,
+  "ContriEdges": 3906,
+  "FNodes": 17640,
+  "BNodes": 3077,
+  "Avg_Time": 0.185,
+  "Avg_Mem": 19.7461,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

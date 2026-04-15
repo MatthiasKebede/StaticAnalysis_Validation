@@ -1,0 +1,25 @@
+{
+  "algo": "com",
+  "bench": "fop",
+  "suffix": "g",
+  "path": "pa-graphs/fop.g",
+  "stats": [
+    {
+      "Time": 112.09,
+      "Mem": 250.297
+    }
+  ],
+  "TT": 150.585,
+  "Nodes": 370007,
+  "Edges": 1856600,
+  "Srcs": 32099,
+  "snks": 62416,
+  "NodeRed": 71.883,
+  "EdgeRed": 73.1987,
+  "Avg_Time": 112.09,
+  "Avg_Mem": 250.297,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

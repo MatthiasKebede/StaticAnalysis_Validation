@@ -1,0 +1,24 @@
+{
+  "algo": "fold",
+  "bench": "h2",
+  "suffix": "g",
+  "path": "pa-graphs/h2.g",
+  "stats": [
+    {
+      "Time": 3.087,
+      "Mem": 97.961
+    }
+  ],
+  "NodeRed": 39.134,
+  "EdgeRed": 25.32,
+  "Nodes": 151070,
+  "Edges": 668916,
+  "Sources": 10924,
+  "Sinks": 22685,
+  "Avg_Time": 3.087,
+  "Avg_Mem": 97.961,
+  "Time_StdDev": 0.0,
+  "Mem_StdDev": 0.0,
+  "Time_CV": 0.0,
+  "Mem_CV": 0.0
+}

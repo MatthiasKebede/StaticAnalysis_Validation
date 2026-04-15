@@ -1,0 +1,9 @@
+{
+    "benchmark": "tomcat",
+    "classes": 8433,
+    "methods": 77106,
+    "app-methods": 9549,
+    "reach-methods": 9486,
+    "reach-app-methods": 295,
+    "call-edges": 50871
+}

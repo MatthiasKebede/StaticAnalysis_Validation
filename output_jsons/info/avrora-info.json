@@ -1,0 +1,9 @@
+{
+    "benchmark": "avrora",
+    "classes": 8737,
+    "methods": 75607,
+    "app-methods": 10838,
+    "reach-methods": 12643,
+    "reach-app-methods": 4295,
+    "call-edges": 63214
+}
